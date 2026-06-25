@@ -1,11 +1,11 @@
 # Terraform version pinning keeps local runs predictable.
 terraform {
-  required_version = "1.15.6"
+  required_version = "1.15.6" # Es bueno versionar terraform
 
   required_providers {
     aws = {
       source  = "hashicorp/aws"
-      version = "6.51.0"
+      version = "6.51.0" # Esto sale en aws "plugins"
     }
   }
 }
@@ -18,7 +18,7 @@ provider "aws" {
       Project    = "Muyu"
       ManagedBy  = "Terraform"
       Repository = "muyu-infrastructure"
-      Owner      = "<your-name-here>"
+      Owner      = "Julio Cesar Cori Ochoa"
     }
   }
 }
